@@ -1,0 +1,23 @@
+{
+    "total_images_processed": 757,
+    "image_size": 224,
+    "split_counts": {
+        "train": 529,
+        "val": 113,
+        "test": 115
+    },
+    "class_counts": {
+        "barretts": 41,
+        "barretts-short-segment": 53,
+        "esophagitis-a": 403,
+        "esophagitis-b-d": 260
+    },
+    "overall_metrics": {
+        "mean_original_aspect_ratio": 1.2162,
+        "mean_direct_distortion_percentage": 17.74,
+        "median_direct_distortion_percentage": 17.143,
+        "mean_padding_percentage": 17.707,
+        "median_padding_percentage": 16.964
+    },
+    "note": "This is a descriptive preprocessing audit. It does not measure model accuracy, clinical quality, or clinical performance."
+}

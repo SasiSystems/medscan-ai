@@ -1,0 +1,9 @@
+Metric,Value
+HyperKvasir images discovered,10662
+GastroVision images discovered,8000
+HyperKvasir images processed,10662
+GastroVision images processed,8000
+Failed images,0
+Exact duplicate pairs,0
+Near-duplicate candidates,60
+pHash Hamming threshold,6

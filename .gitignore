@@ -66,3 +66,90 @@ node_modules/
 
 # Docker
 *.pid
+
+# All Python virtual environments
+**/.venv/
+**/venv/
+**/env/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dataset archives
+**/*training_files.zip
+**/*.dataset.zip
+
+# Model artifacts
+**/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Python caches
+**/__pycache__/
+*.py[cod]
+
+# Frontend dependencies
+**/node_modules/
+
+
+# Medical image samples and visual review artifacts
+applications/SEDS/error_analysis/
+
+# Third-party research repository and pretrained weights
+applications/SEDS/research/
+
+# Research papers - retain locally
+reference papers/
+
+# Empty temporary prediction output
+applications/SEDS/models/endoscopy/test_predictions.csv
+
+
+# Medical dataset-derived visual inspection artifacts
+applications/SEDS/models/endoscopy/evaluation/barretts_image_inspection/
+applications/SEDS/models/endoscopy/evaluation/cross_dataset_visual_inspection/
+applications/SEDS/models/endoscopy/evaluation/near_duplicate_audit/visual_inspection/
+applications/SEDS/models/endoscopy/evaluation/orb_verification/visual_matches/
+applications/SEDS/models/endoscopy/evaluation/gradcam/
+applications/SEDS/models/endoscopy/evaluation/barretts_quality_audit/similar_pair_comparison.png
+applications/SEDS/models/endoscopy/evaluation/error_analysis_1.png
+applications/SEDS/models/endoscopy/evaluation/error_analysis_2.png
+applications/SEDS/models/endoscopy/evaluation/error_analysis_3.png
+
+
+# Individual image-level experimental predictions
+**/test_predictions*.csv
+
+
+# Individual medical image audit records
+**/image_inventory.csv
+**/image_hash_inventory.csv
+**/near_duplicate_pairs.csv
+**/potential_label_mismatches.csv
+**/potential_similar_images.csv
+**/prediction_comparison.csv
+
+
+# Additional individual dataset audit outputs
+**/duplicate_images.csv
+**/cross_split_duplicates.csv
+
+
+# Individual image-level audit and verification records
+**/image_quality_metrics.csv
+**/near_duplicate_candidates.csv
+**/verification_results.csv
+**/cross_split_near_duplicates.csv
+**/orb_verification_results.csv
+**/failed_images.csv
+**/failed_hash_images.csv
+**/corrupted_images.csv
+
+
+# Empty cross-dataset audit output
+**/exact_duplicates.csv
+

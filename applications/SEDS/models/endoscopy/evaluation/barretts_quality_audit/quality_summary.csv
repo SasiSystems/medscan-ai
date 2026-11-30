@@ -1,0 +1,5 @@
+,brightness,brightness,brightness,brightness,brightness,contrast,contrast,contrast,contrast,contrast,sharpness,sharpness,sharpness,sharpness,sharpness,black_pixel_percentage,black_pixel_percentage,black_pixel_percentage,black_pixel_percentage,black_pixel_percentage,width,width,width,width,width,height,height,height,height,height
+,mean,median,std,min,max,mean,median,std,min,max,mean,median,std,min,max,mean,median,std,min,max,mean,median,std,min,max,mean,median,std,min,max
+class,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+barretts,137.462,139.234,17.701,96.0,171.519,49.705,49.536,7.051,37.456,64.153,171.327,125.288,145.444,33.8,662.594,2.925,2.704,2.97,0.001,6.674,1105.571,1221.0,264.869,613,1349,914.786,1012.5,208.595,524,1071
+barretts-short-segment,136.327,138.956,17.472,97.319,164.499,50.082,49.887,7.16,36.075,62.941,204.757,99.978,208.103,36.184,839.91,4.163,5.531,2.759,0.001,6.823,1196.676,1221.0,182.629,613,1349,984.486,1013.0,140.544,524,1071

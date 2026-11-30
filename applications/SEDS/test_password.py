@@ -4,13 +4,13 @@ if hasattr(sys.stdout, "reconfigure"):
 
 from backend.utils.password import hash_password, verify_password
 
-password = "MyStrongPassword123!"
+pwd = "dummy-test-password-only"
 
-hashed = hash_password(password)
+hashed = hash_password(pwd)
 
 print("Hashed Password:")
 print(hashed)
 
-print("\nVerification Test:")
-print("Correct Password Match:", verify_password(password, hashed))
-print("Wrong Password Match:", verify_password("WrongPassword", hashed))
+print("\nVerification Results:")
+print("Correct password check:", verify_password(pwd, hashed))
+print("Wrong password check:", verify_password("wrongpassword", hashed))

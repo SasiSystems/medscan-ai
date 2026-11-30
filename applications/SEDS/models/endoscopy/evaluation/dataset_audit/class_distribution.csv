@@ -1,0 +1,13 @@
+split,class_name,image_count
+train,barretts,28
+train,barretts-short-segment,37
+train,esophagitis-a,282
+train,esophagitis-b-d,182
+val,barretts,6
+val,barretts-short-segment,8
+val,esophagitis-a,60
+val,esophagitis-b-d,39
+test,barretts,7
+test,barretts-short-segment,8
+test,esophagitis-a,61
+test,esophagitis-b-d,39

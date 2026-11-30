@@ -1,0 +1,84 @@
+{
+    "experiment": "E3_regularization",
+    "evaluation_type": "development_test",
+    "clinical_validation": false,
+    "architecture": "EfficientNet-B0",
+    "dropout": 0.5,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.001,
+    "checkpoint_epoch": 9,
+    "test_images": 168,
+    "class_names": [
+        "barretts",
+        "barretts_short_segment",
+        "barretts_ungraded",
+        "esophagitis_a",
+        "esophagitis_b_d",
+        "esophagitis_ungraded",
+        "normal_esophagus"
+    ],
+    "accuracy": 0.6666666666666666,
+    "macro_precision": 0.551425637640501,
+    "macro_recall": 0.5464181258884386,
+    "macro_f1": 0.5437664446102867,
+    "weighted_precision": 0.671509658071075,
+    "weighted_recall": 0.6666666666666666,
+    "weighted_f1": 0.6641980733729677,
+    "classification_report": {
+        "barretts": {
+            "precision": 0.25,
+            "recall": 0.14285714285714285,
+            "f1-score": 0.18181818181818182,
+            "support": 7.0
+        },
+        "barretts_short_segment": {
+            "precision": 0.1111111111111111,
+            "recall": 0.125,
+            "f1-score": 0.11764705882352941,
+            "support": 8.0
+        },
+        "barretts_ungraded": {
+            "precision": 0.5555555555555556,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.6060606060606061,
+            "support": 15.0
+        },
+        "esophagitis_a": {
+            "precision": 0.7735849056603774,
+            "recall": 0.6721311475409836,
+            "f1-score": 0.7192982456140351,
+            "support": 61.0
+        },
+        "esophagitis_b_d": {
+            "precision": 0.6530612244897959,
+            "recall": 0.8205128205128205,
+            "f1-score": 0.7272727272727273,
+            "support": 39.0
+        },
+        "esophagitis_ungraded": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5882352941176471,
+            "f1-score": 0.625,
+            "support": 17.0
+        },
+        "normal_esophagus": {
+            "precision": 0.85,
+            "recall": 0.8095238095238095,
+            "f1-score": 0.8292682926829268,
+            "support": 21.0
+        },
+        "accuracy": 0.6666666666666666,
+        "macro avg": {
+            "precision": 0.551425637640501,
+            "recall": 0.5464181258884386,
+            "f1-score": 0.5437664446102867,
+            "support": 168.0
+        },
+        "weighted avg": {
+            "precision": 0.671509658071075,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.6641980733729677,
+            "support": 168.0
+        }
+    }
+}

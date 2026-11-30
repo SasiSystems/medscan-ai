@@ -1,0 +1,39 @@
+{
+    "barretts": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+    },
+    "barretts-short-segment": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8.0
+    },
+    "esophagitis-a": {
+        "precision": 0.8125,
+        "recall": 0.8666666666666667,
+        "f1-score": 0.8387096774193549,
+        "support": 60.0
+    },
+    "esophagitis-b-d": {
+        "precision": 0.723404255319149,
+        "recall": 0.8717948717948718,
+        "f1-score": 0.7906976744186046,
+        "support": 39.0
+    },
+    "accuracy": 0.7610619469026548,
+    "macro avg": {
+        "precision": 0.3839760638297872,
+        "recall": 0.4346153846153846,
+        "f1-score": 0.40735183795948987,
+        "support": 113.0
+    },
+    "weighted avg": {
+        "precision": 0.6810864244021841,
+        "recall": 0.7610619469026548,
+        "f1-score": 0.7182282296237776,
+        "support": 113.0
+    }
+}

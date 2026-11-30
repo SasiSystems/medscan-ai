@@ -1,0 +1,4 @@
+,accuracy,macro_precision,macro_recall,macro_f1
+Original,0.708,0.5424,0.574,0.552
+Balanced,0.6991,0.4893,0.512,0.4885
+Augmented,0.7611,0.384,0.4346,0.4074

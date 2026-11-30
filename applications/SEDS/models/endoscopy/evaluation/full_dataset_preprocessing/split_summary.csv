@@ -1,0 +1,4 @@
+split,image_count,mean_width,mean_height,mean_aspect_ratio,mean_direct_distortion,mean_padding_percentage
+test,115,1225.948,1005.191,1.218,17.893,17.845
+train,529,1207.357,991.898,1.215,17.674,17.642
+val,113,1221.071,1000.956,1.218,17.893,17.873

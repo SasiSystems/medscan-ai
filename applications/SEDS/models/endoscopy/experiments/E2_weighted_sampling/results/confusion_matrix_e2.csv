@@ -1,0 +1,8 @@
+,barretts,barretts_short_segment,barretts_ungraded,esophagitis_a,esophagitis_b_d,esophagitis_ungraded,normal_esophagus
+barretts,1,1,0,2,3,0,0
+barretts_short_segment,1,1,0,4,2,0,0
+barretts_ungraded,0,0,11,0,0,2,2
+esophagitis_a,2,0,0,50,9,0,0
+esophagitis_b_d,0,0,0,6,33,0,0
+esophagitis_ungraded,0,0,1,0,0,13,3
+normal_esophagus,0,0,1,1,0,1,18

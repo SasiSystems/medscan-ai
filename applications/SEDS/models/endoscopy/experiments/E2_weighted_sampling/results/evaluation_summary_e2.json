@@ -1,0 +1,82 @@
+{
+    "experiment": "E2_weighted_sampling",
+    "evaluation_type": "development_test",
+    "clinical_validation": false,
+    "sampling_strategy": "WeightedRandomSampler",
+    "loss_function": "CrossEntropyLoss",
+    "checkpoint_epoch": 23,
+    "test_images": 168,
+    "class_names": [
+        "barretts",
+        "barretts_short_segment",
+        "barretts_ungraded",
+        "esophagitis_a",
+        "esophagitis_b_d",
+        "esophagitis_ungraded",
+        "normal_esophagus"
+    ],
+    "accuracy": 0.7559523809523809,
+    "macro_precision": 0.6695772850044689,
+    "macro_recall": 0.612695027569666,
+    "macro_f1": 0.6210695067087737,
+    "weighted_precision": 0.7409837347446787,
+    "weighted_recall": 0.7559523809523809,
+    "weighted_f1": 0.7402260719014014,
+    "classification_report": {
+        "barretts": {
+            "precision": 0.25,
+            "recall": 0.14285714285714285,
+            "f1-score": 0.18181818181818182,
+            "support": 7.0
+        },
+        "barretts_short_segment": {
+            "precision": 0.5,
+            "recall": 0.125,
+            "f1-score": 0.2,
+            "support": 8.0
+        },
+        "barretts_ungraded": {
+            "precision": 0.8461538461538461,
+            "recall": 0.7333333333333333,
+            "f1-score": 0.7857142857142857,
+            "support": 15.0
+        },
+        "esophagitis_a": {
+            "precision": 0.7936507936507936,
+            "recall": 0.819672131147541,
+            "f1-score": 0.8064516129032258,
+            "support": 61.0
+        },
+        "esophagitis_b_d": {
+            "precision": 0.7021276595744681,
+            "recall": 0.8461538461538461,
+            "f1-score": 0.7674418604651163,
+            "support": 39.0
+        },
+        "esophagitis_ungraded": {
+            "precision": 0.8125,
+            "recall": 0.7647058823529411,
+            "f1-score": 0.7878787878787878,
+            "support": 17.0
+        },
+        "normal_esophagus": {
+            "precision": 0.782608695652174,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.8181818181818182,
+            "support": 21.0
+        },
+        "accuracy": 0.7559523809523809,
+        "macro avg": {
+            "precision": 0.6695772850044689,
+            "recall": 0.612695027569666,
+            "f1-score": 0.6210695067087737,
+            "support": 168.0
+        },
+        "weighted avg": {
+            "precision": 0.7409837347446787,
+            "recall": 0.7559523809523809,
+            "f1-score": 0.7402260719014014,
+            "support": 168.0
+        }
+    }
+}

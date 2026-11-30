@@ -1,0 +1,11 @@
+{
+    "total_images_processed": 65,
+    "class_counts": {
+        "barretts": 28,
+        "barretts-short-segment": 37
+    },
+    "potential_similar_pairs": 1,
+    "near_duplicate_threshold": 6,
+    "black_pixel_threshold": 15,
+    "warning": "Image-quality metrics and perceptual hash are screening indicators, not clinical quality assessments or proof of duplicates."
+}

@@ -1,0 +1,58 @@
+{
+    "total_images": 757,
+    "valid_images": 757,
+    "corrupted_images": 0,
+    "exact_duplicate_groups": 0,
+    "images_in_duplicate_groups": 0,
+    "cross_split_duplicate_groups": 0,
+    "split_counts": {
+        "train": 529,
+        "val": 113,
+        "test": 115
+    },
+    "class_distribution": {
+        "train/barretts": 28,
+        "train/barretts-short-segment": 37,
+        "train/esophagitis-a": 282,
+        "train/esophagitis-b-d": 182,
+        "val/barretts": 6,
+        "val/barretts-short-segment": 8,
+        "val/esophagitis-a": 60,
+        "val/esophagitis-b-d": 39,
+        "test/barretts": 7,
+        "test/barretts-short-segment": 8,
+        "test/esophagitis-a": 61,
+        "test/esophagitis-b-d": 39
+    },
+    "image_formats": {
+        "JPEG": 757
+    },
+    "image_dimensions": {
+        "1221x1012": 181,
+        "1349x1071": 159,
+        "1221x1021": 4,
+        "613x524": 39,
+        "1225x1013": 102,
+        "1225x1015": 80,
+        "1225x1014": 19,
+        "1221x1013": 66,
+        "1225x1016": 2,
+        "1216x1003": 1,
+        "1221x1014": 10,
+        "1221x1020": 31,
+        "614x524": 1,
+        "1221x1011": 34,
+        "1279x1023": 12,
+        "613x523": 4,
+        "1225x1012": 3,
+        "1231x1047": 1,
+        "1207x1014": 1,
+        "614x523": 1,
+        "1220x1012": 1,
+        "1218x1014": 1,
+        "655x524": 2,
+        "1193x1012": 1,
+        "1240x1021": 1
+    },
+    "patient_level_independence_verified": false
+}
